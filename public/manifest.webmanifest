@@ -1,0 +1,20 @@
+
+{
+  "name": "SmartLocker Management System",
+  "short_name": "SmartLocker",
+  "description": "SmartLocker Intelligent Parcel Locker Management",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fa",
+  "theme_color": "#142139",
+  "icons": [
+    {
+      "src": "/smartlocker.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
