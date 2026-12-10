@@ -1,4 +1,3 @@
-
 const CACHE_NAME = 'smartlocker-v2'
 const BASE_PATH = '/Smart-Locker-1.0/'
 
